@@ -1,5 +1,5 @@
 <?php 
-class Tareas {
+class Tarea {
     protected int $id;
     protected string $texto;
     protected bool $hecha;
@@ -31,7 +31,7 @@ class Tareas {
     }
 
     public function getTipo(): string {
-        return "normal";
+        return "Normal";
     }
 
     public function toArray(): array {
@@ -39,7 +39,7 @@ class Tareas {
             'id' => $this->id,
             'texto' => $this->texto,
             'hecha' => $this->hecha,
-            'tipo' => "normal"
+            'tipo' => $this->getTipo()
         ];
     }
 }
